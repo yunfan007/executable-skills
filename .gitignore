@@ -1,0 +1,14 @@
+# 助手会话与项目数据
+.workbuddy/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.log
+~$*

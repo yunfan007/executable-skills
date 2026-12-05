@@ -1,0 +1,7 @@
+# 统一换行，保证 Windows 检出后脚本仍是 CRLF
+* text=auto
+*.ps1 text eol=crlf
+*.md text eol=crlf
+*.json text eol=crlf
+*.csv text eol=crlf
+*.zip binary

@@ -1,0 +1,15 @@
+{
+  "_comment": "由 templates\\design-tokens.md 抽出的可校验部分：色对、间距、字号。disabled 文本属 WCAG 豁免项，未列入 pairs。",
+  "pairs": [
+    { "fg": "#1a1d21", "bg": "#ffffff", "use": "body" },
+    { "fg": "#5b6472", "bg": "#ffffff", "use": "body" },
+    { "fg": "#5b6472", "bg": "#f7f8fa", "use": "body" },
+    { "fg": "#1a4fba", "bg": "#ffffff", "use": "body" },
+    { "fg": "#ffffff", "bg": "#1a4fba", "use": "body" },
+    { "fg": "#ffffff", "bg": "#2f6fed", "use": "large" },
+    { "fg": "#767f8c", "bg": "#ffffff", "use": "graphic" },
+    { "fg": "#2f6fed", "bg": "#ffffff", "use": "graphic" }
+  ],
+  "spacing": [4, 8, 12, 16, 24, 32, 48, 64],
+  "fontSize": [12, 14, 16, 20, 24, 32]
+}

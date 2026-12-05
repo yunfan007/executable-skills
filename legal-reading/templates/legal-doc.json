@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "XX 数据管理条例（示例稿）",
+    "docNumber": "示例令第 3 号",
+    "docType": "行政法规",
+    "issuingAuthority": "示例机关",
+    "effectiveDate": "2026-01-01",
+    "statistics": { "totalArticles": 3, "totalChars": 210 }
+  },
+  "structure": [
+    { "level": "章", "title": "第一章 总则", "children": ["第1条", "第2条"] },
+    { "level": "章", "title": "第二章 义务", "children": ["第3条"] }
+  ],
+  "articles": [
+    {
+      "id": "第1条",
+      "category": ["定义"],
+      "text": "本条例所称数据，指以电子或其他方式记录的信息。",
+      "paragraphs": []
+    },
+    {
+      "id": "第2条",
+      "category": ["义务", "期限"],
+      "text": "数据处理者应当在收集前取得同意；未取得同意的，不得处理。",
+      "paragraphs": [ { "clause": null, "items": [] } ]
+    },
+    {
+      "id": "第3条",
+      "category": ["义务", "例外", "罚则"],
+      "text": "处理者应当在 15 个工作日内答复查阅请求，但涉及第三人权益的除外。",
+      "paragraphs": [ { "clause": "第二款", "items": ["（一）涉及第三人权益的，可以延期答复"] } ]
+    }
+  ],
+  "glossary": [
+    { "term": "数据", "definition": "以电子或其他方式记录的信息", "source": "第1条" }
+  ],
+  "obligations": [
+    { "subject": "数据处理者", "action": "收集前取得同意", "condition": "收集前", "source": "第2条", "consequence": "不得处理" },
+    { "subject": "处理者", "action": "答复查阅请求", "condition": "收到请求后 15 个工作日内", "source": "第3条", "consequence": null }
+  ],
+  "rights": [
+    { "subject": "个人", "right": "请求查阅其个人数据", "source": "第3条" }
+  ],
+  "penalties": [
+    { "behavior": "未经同意处理数据", "penalty": "责令改正", "amount": null, "source": "第2条" }
+  ],
+  "deadlines": [
+    { "matter": "答复查阅请求", "duration": "15 个工作日", "from": "收到请求之日", "source": "第3条" }
+  ]
+}

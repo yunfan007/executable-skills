@@ -1,0 +1,35 @@
+{
+  "goal": "把仓库里的 X 模块从同步改成异步",
+  "budget": { "minutes": 90, "max_retry_per_step": 3 },
+  "assumptions": [
+    "运行时已支持 async 主循环，无需升级依赖",
+    "对外接口签名保持不变，内部改实现"
+  ],
+  "red_lines": ["发布 tag", "改数据库结构", "触碰生产凭据"],
+  "steps": [
+    {
+      "id": "S1",
+      "do": "盘点 X 模块的同步调用点，列出调用方",
+      "done_when": "生成 docs/x-async-calls.md，且其中调用点数与 grep 计数一致",
+      "rollback": "删除该文档即可",
+      "status": "done",
+      "evidence": "grep -rn 'blocking_' src/x | wc -l  => 17，文档记录 17 条"
+    },
+    {
+      "id": "S2",
+      "do": "改造核心函数为 async，保留同步包装",
+      "done_when": "cargo test x:: 全绿，且 clippy 无新增告警",
+      "rollback": "git checkout -- src/x/core.rs",
+      "status": "doing",
+      "evidence": ""
+    },
+    {
+      "id": "S3",
+      "do": "移除同步包装，改所有调用点",
+      "done_when": "全仓构建通过，集成测试 62 条全绿",
+      "rollback": "git revert <S3 提交>",
+      "status": "todo",
+      "evidence": ""
+    }
+  ]
+}
