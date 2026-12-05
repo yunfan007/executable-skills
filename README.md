@@ -82,6 +82,10 @@ code-review/
 
 第三张表不写。多一张就多一处要同步，只改一边时检查照样是绿的，等于没有。
 
+## 直接装
+
+不想 clone 就直接下：**[Releases](https://github.com/yunfan007/executable-skills/releases)** 里有 17 个单技能包和一个全量包，附 `SHA256SUMS.txt`，`sha256sum -c` 可验。解压后把目录放进助手读技能的位置即可。
+
 ## 用起来
 
 整个目录可以整体搬走，复制进助手读技能的位置，比如 `.workbuddy\skills\`。在你的任务仓库下执行：
