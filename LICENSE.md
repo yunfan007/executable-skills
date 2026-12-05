@@ -1,6 +1,6 @@
-# Perisc Open Content Agreement
+# Dfrisc Open Content Agreement
 
-**版本 1.0 · 中文名「Perisc 开放内容协议」· 简称 POCA**
+**版本 1.0 · 中文名「Perisc 开放内容协议」· 简称 DOCA**
 
 > 本协议为授权人自订的开放内容授权条款，不属于任何公开许可证体系（如 MIT、Apache、GPL 等）。
 > 本协议以中文文本为唯一正式版本，任何其他语言的表述仅供参考，不构成对本协议的修改。
@@ -9,7 +9,7 @@
 
 ## 第 0 条　名称、定义与适用范围
 
-0.1　本协议名称为 **Perisc Open Content Agreement**（中文名「Perisc 开放内容协议」，简称 **POCA**），版本为 1.0。
+0.1　本协议名称为 **Dfrisc Open Content Agreement**（中文名「Dfrisc 开放内容协议」，简称 **DOCA**），版本为 1.0。
 
 0.2　本协议适用于授权人随本协议一并发布、或以其他方式明示适用本协议的全部内容，包括但不限于源代码、目标代码、可执行程序、构建脚本、文档、标准文本、示例、图形与图标素材、数据文件及其他材料，以下合称**「本内容」**。本内容涵盖其全部或任何部分，以及其后续由任何人发布的任何版本。
 
@@ -146,11 +146,11 @@
 
 12.2　若希望在衍生作品中声明授权来源，可使用如下表述：
 
-> 本作品依《Perisc Open Content Agreement》（POCA v1.0）授权使用。
+> 本作品依《Dfrisc Open Content Agreement》（DOCA v1.0）授权使用。
 
 12.3　在合理可行的范围内保留原始权利声明与作者信息。
 
 ---
 
-*Perisc Open Content Agreement v1.0*
+*Dfrisc Open Content Agreement v1.0*
 
